@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>OTwo · كيمياء بطريقة ممتعة</title>
+  <meta name="description" content="شرح الكيمياء لطلاب الكويت مع أسامه شرمانه — قناة يوتيوب وتطبيق OTwo على أندرويد وآيفون." />
+  <meta name="theme-color" content="#f4f7fc" />
+  <meta property="og:title" content="OTwo · كيمياء بطريقة ممتعة" />
+  <meta property="og:description" content="الشرح الكامل على يوتيوب، والاختبارات والمتابعة على تطبيق OTwo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lionheart2200.github.io/otwo-links/" />
+  <style>
+    /* الخط الأساسي: Alan Sans (يدعم العربي والإنجليزي) */
+    @font-face { font-family: "Alan Sans"; src: url("fonts/AlanSans-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Alan Sans"; src: url("fonts/AlanSans-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+    @font-face { font-family: "Alan Sans"; src: url("fonts/AlanSans-ExtraBold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+
+    :root {
+      --bg: #f4f7fc; --ink: #14213d; --soft: #5b6b88;
+      --blue: #3b82f6; --blue-d: #1e4fb8; --orange: #e0560b; --yellow: #f5b82e;
+      --card: rgba(255, 255, 255, .78);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { min-height: 100%; }
+    body {
+      font-family: "Alan Sans", "Readex Pro", system-ui, sans-serif;
+      color: var(--ink); background: var(--bg);
+      display: flex; justify-content: center;
+      padding: max(28px, env(safe-area-inset-top)) 20px max(28px, env(safe-area-inset-bottom));
+      overflow-x: hidden; -webkit-font-smoothing: antialiased;
+    }
+
+    /* فقاعات ناعمة في الخلفية */
+    .blob { position: fixed; border-radius: 50%; filter: blur(50px); opacity: .5; z-index: -1; animation: drift 18s ease-in-out infinite alternate; }
+    .b1 { width: 320px; height: 320px; background: #cfe0ff; top: -90px; right: -80px; }
+    .b2 { width: 260px; height: 260px; background: #ffe2c9; bottom: -60px; left: -70px; animation-delay: -6s; }
+    .b3 { width: 180px; height: 180px; background: #fff1bf; top: 45%; left: 60%; animation-delay: -11s; }
+    @keyframes drift { to { transform: translate(30px, -40px) scale(1.08); } }
+
+    /* ذرات صغيرة تطفو بهدوء */
+    .atom-dot { position: fixed; border-radius: 50%; z-index: -1; opacity: .55; animation: floaty 9s ease-in-out infinite; }
+    @keyframes floaty { 50% { transform: translateY(-18px); } }
+
+    main { width: 100%; max-width: 440px; text-align: center; }
+
+    /* الإلكترون */
+    .mascot { width: 168px; height: 168px; margin: 6px auto 4px; animation: bob 3.2s ease-in-out infinite; }
+    @keyframes bob { 50% { transform: translateY(-8px) rotate(-2deg); } }
+    .lid { transform-box: fill-box; transform-origin: top; animation: blink 4.6s infinite; }
+    @keyframes blink { 0%, 93%, 100% { transform: scaleY(0); } 96% { transform: scaleY(1); } }
+    .wave { transform-box: fill-box; transform-origin: 10% 10%; animation: wave 2.6s ease-in-out infinite; }
+    @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-22deg); } 80% { transform: rotate(8deg); } 90% { transform: rotate(-14deg); } }
+    .shadow { width: 96px; height: 14px; margin: -30px auto 18px; border-radius: 50%; background: #1b2a4a; opacity: .1; filter: blur(4px); animation: shadow 3.2s ease-in-out infinite; }
+    @keyframes shadow { 50% { transform: scaleX(.82); opacity: .07; } }
+
+    h1 { font-size: 40px; font-weight: 800; letter-spacing: .5px; line-height: 1.1; }
+    h1 .o2 { color: var(--blue); }
+    .tag { margin-top: 8px; font-size: 17px; font-weight: 500; color: var(--soft); line-height: 1.6; }
+    .by { display: inline-block; margin-top: 12px; padding: 6px 16px; border-radius: 999px; font-size: 15px; font-weight: 700;
+          background: #fff; color: var(--ink); box-shadow: 0 4px 14px rgba(20,33,61,.07); }
+
+    .links { margin-top: 26px; display: grid; gap: 14px; }
+    .btn {
+      position: relative; display: flex; align-items: center; gap: 14px;
+      padding: 14px 16px; border-radius: 22px; text-decoration: none; color: var(--ink);
+      background: var(--card); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(255,255,255,.9);
+      box-shadow: 0 10px 26px rgba(20,33,61,.08), inset 0 1px 0 #fff;
+      transition: transform .25s cubic-bezier(.175,.885,.32,1.275), box-shadow .25s;
+      opacity: 0; animation: pop .6s cubic-bezier(.175,.885,.32,1.275) forwards;
+    }
+    .btn:nth-child(1) { animation-delay: .15s; } .btn:nth-child(2) { animation-delay: .28s; } .btn:nth-child(3) { animation-delay: .41s; }
+    @keyframes pop { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+    .btn:hover, .btn:focus-visible { transform: translateY(-3px) scale(1.015); box-shadow: 0 16px 34px rgba(20,33,61,.13), inset 0 1px 0 #fff; outline: none; }
+    .btn:active { transform: scale(.98); }
+    .ico { flex: 0 0 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; box-shadow: inset 0 -3px 0 rgba(0,0,0,.12); }
+    .ico svg { width: 26px; height: 26px; }
+    .txt { flex: 1; text-align: right; }
+    .txt b { display: block; font-size: 18px; font-weight: 800; }
+    .txt span { display: block; margin-top: 2px; font-size: 14px; font-weight: 500; color: var(--soft); }
+    .arrow { color: #a3b0c7; font-size: 22px; font-weight: 700; }
+    .yt .ico { background: linear-gradient(145deg, #ff5a5a, #d92626); }
+    .gp .ico { background: linear-gradient(145deg, #34d399, #059669); }
+    .as .ico { background: linear-gradient(145deg, #4b5563, #111827); }
+
+    /* إبراز متجر هاتف الزائر */
+    .btn.mine { border-color: var(--yellow); }
+    .btn.mine::after {
+      content: "لجوالك"; position: absolute; top: -10px; left: 16px; padding: 3px 10px; border-radius: 999px;
+      background: var(--yellow); color: var(--ink); font-size: 12px; font-weight: 800; box-shadow: 0 4px 10px rgba(245,184,46,.35);
+    }
+
+    .social { margin-top: 22px; display: flex; justify-content: center; gap: 14px; }
+    .soc { width: 54px; height: 54px; border-radius: 18px; display: grid; place-items: center; text-decoration: none;
+           background: var(--card); border: 1.5px solid rgba(255,255,255,.9); box-shadow: 0 8px 20px rgba(20,33,61,.08), inset 0 1px 0 #fff;
+           transition: transform .25s cubic-bezier(.175,.885,.32,1.275); opacity: 0; animation: pop .6s cubic-bezier(.175,.885,.32,1.275) forwards; }
+    .soc:nth-child(1) { animation-delay: .55s; } .soc:nth-child(2) { animation-delay: .63s; } .soc:nth-child(3) { animation-delay: .71s; }
+    .soc:hover, .soc:focus-visible { transform: translateY(-3px) rotate(-4deg); outline: none; }
+    .soc svg { width: 26px; height: 26px; }
+    .social-label { margin-top: 26px; font-size: 14px; font-weight: 700; color: var(--soft); }
+    .note { margin-top: 26px; font-size: 14px; font-weight: 500; color: var(--soft); line-height: 1.7; }
+    footer { margin-top: 18px; font-size: 12px; color: #a3b0c7; }
+
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .btn { opacity: 1; } }
+  </style>
+</head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <i class="atom-dot" style="width:14px;height:14px;background:#ffd166;top:18%;left:12%"></i>
+  <i class="atom-dot" style="width:10px;height:10px;background:#06d6a0;top:62%;right:8%;animation-delay:-3s"></i>
+  <i class="atom-dot" style="width:12px;height:12px;background:#a78bfa;top:82%;left:22%;animation-delay:-5s"></i>
+  <i class="atom-dot" style="width:9px;height:9px;background:#ef476f;top:30%;right:14%;animation-delay:-7s"></i>
+
+  <main>
+    <!-- الإلكترون: نفس شخصية الفيديوهات -->
+    <svg class="mascot" viewBox="-200 -200 400 400" role="img" aria-label="إلكترون OTwo يلوّح">
+      <defs>
+        <radialGradient id="body" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#8fc3ff"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e4fb8"/></radialGradient>
+        <radialGradient id="cheek"><stop offset="0" stop-color="#ff7aa8" stop-opacity=".55"/><stop offset="1" stop-color="#ff7aa8" stop-opacity="0"/></radialGradient>
+        <radialGradient id="iris" cx="40%" cy="35%"><stop offset="0" stop-color="#7a4a22"/><stop offset="1" stop-color="#2b170a"/></radialGradient>
+      </defs>
+      <path d="M-185 14 A185 52 -12 0 1 185 -14" fill="none" stroke="#f5b82e" stroke-width="13" stroke-linecap="round" opacity=".7" transform="translate(0 62)"/>
+      <g class="wave"><path d="M118 10 Q170 -30 172 -95" stroke="#2c66d6" stroke-width="28" stroke-linecap="round" fill="none"/><circle cx="172" cy="-102" r="21" fill="#3b82f6"/></g>
+      <path d="M-118 20 Q-150 60 -160 105" stroke="#2c66d6" stroke-width="28" stroke-linecap="round" fill="none"/><circle cx="-161" cy="112" r="21" fill="#3b82f6"/>
+      <circle r="135" fill="url(#body)"/>
+      <ellipse cx="-52" cy="-70" rx="38" ry="22" fill="#fff" opacity=".55" transform="rotate(-30 -52 -70)"/>
+      <ellipse cx="-82" cy="40" rx="30" ry="18" fill="url(#cheek)"/><ellipse cx="82" cy="40" rx="30" ry="18" fill="url(#cheek)"/>
+      <g transform="translate(-46 -12)"><ellipse rx="38" ry="44" fill="#fff"/><circle r="23" fill="url(#iris)"/><circle r="12" fill="#0d0703"/><circle cx="-8" cy="-9" r="6" fill="#fff"/><rect class="lid" x="-41" y="-48" width="82" height="96" fill="#3b82f6"/></g>
+      <g transform="translate(46 -12)"><ellipse rx="38" ry="44" fill="#fff"/><circle r="23" fill="url(#iris)"/><circle r="12" fill="#0d0703"/><circle cx="-8" cy="-9" r="6" fill="#fff"/><rect class="lid" x="-41" y="-48" width="82" height="96" fill="#3b82f6"/></g>
+      <path d="M-34 48 Q0 80 34 48" stroke="#5a1430" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <path d="M185 -14 A185 52 -12 0 1 -185 14" fill="none" stroke="#f5b82e" stroke-width="13" stroke-linecap="round" transform="translate(0 62)"/>
+    </svg>
+    <div class="shadow"></div>
+
+    <h1><span class="o2">O</span>Two</h1>
+    <p class="tag">الكيمياء بطريقة ممتعة لطلاب الكويت 🧪</p>
+    <span class="by">مع أسامه شرمانه</span>
+
+    <nav class="links">
+      <a class="btn yt" href="https://www.youtube.com/@OTwoapp.2" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+        <span class="txt"><b>الشرح الكامل على يوتيوب</b><span>دروس بالموشن جرافيك والضحك</span></span>
+        <span class="arrow">‹</span>
+      </a>
+      <a class="btn gp" id="android" href="https://play.google.com/store/apps/details?id=com.shermana.otwo_platform" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></span>
+        <span class="txt"><b>حمّل التطبيق لأندرويد</b><span>من Google Play</span></span>
+        <span class="arrow">‹</span>
+      </a>
+      <a class="btn as" id="ios" href="https://apps.apple.com/us/app/otwo-platform/id6780650839" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 5.5h3"/></svg></span>
+        <span class="txt"><b>حمّل التطبيق لآيفون</b><span>من App Store</span></span>
+        <span class="arrow">‹</span>
+      </a>
+    </nav>
+
+    <p class="social-label">تابعنا 👋</p>
+    <div class="social">
+      <a class="soc" href="https://www.tiktok.com/@o.two46" target="_blank" rel="noopener" aria-label="تيك توك">
+        <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" stroke="#25F4EE" stroke-width="2.4" transform="translate(-.8 -.6)"/><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" stroke="#FE2C55" stroke-width="2.4" transform="translate(.8 .6)"/><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.3 5 4.5" stroke="#111" stroke-width="2.4"/></svg>
+      </a>
+      <a class="soc" href="https://www.instagram.com/otwo.app" target="_blank" rel="noopener" aria-label="إنستقرام">
+        <svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".4" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5.5" stroke="url(#ig)" stroke-width="2.3"/><circle cx="12" cy="12" r="4.2" stroke="url(#ig)" stroke-width="2.3"/><circle cx="17.3" cy="6.7" r="1.3" fill="#d62976"/></svg>
+      </a>
+      <a class="soc" href="https://www.snapchat.com/add/otwoapp" target="_blank" rel="noopener" aria-label="سناب شات">
+        <svg viewBox="0 0 24 24"><path d="M12 3.2c3 0 5 2.3 5 5.2v2.1l1.6-.5c.6-.1.9.6.4 1l-1.8 1.1c.5 1.6 1.6 2.8 3.2 3.3.5.2.4.8-.1 1-1 .3-1.6.4-1.9.9-.2.4-.3.9-1 .9-.8 0-1.6-.5-3 .3-.9.6-1.5 1-2.4 1s-1.5-.4-2.4-1c-1.4-.8-2.2-.3-3-.3-.7 0-.8-.5-1-.9-.3-.5-.9-.6-1.9-.9-.5-.2-.6-.8-.1-1 1.6-.5 2.7-1.7 3.2-3.3L4.9 11c-.5-.4-.2-1.1.4-1l1.7.5V8.4c0-2.9 2-5.2 5-5.2z" fill="#FFFC00" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <p class="note">شوف الشرح على يوتيوب،<br />واختبر نفسك وتابع مستواك على التطبيق ✨</p>
+    <footer>© OTwo Platform</footer>
+  </main>
+
+  <script>
+    // نبرز متجر جوال الزائر ونرفعه لفوق الأزرار
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      var el = isIOS ? document.getElementById("ios") : isAndroid ? document.getElementById("android") : null;
+      if (el) { el.classList.add("mine"); el.parentNode.insertBefore(el, el.parentNode.children[1]); }
+    })();
+  </script>
+</body>
+</html>
