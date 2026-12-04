@@ -9,6 +9,9 @@
   <meta property="og:title" content="OTwo · كيمياء بطريقة ممتعة" />
   <meta property="og:description" content="الشرح الكامل على يوتيوب، والاختبارات والمتابعة على تطبيق OTwo." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://lionheart2200.github.io/otwo-links/og.png" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:url" content="https://lionheart2200.github.io/otwo-links/" />
   <style>
     /* الخط الأساسي: Alan Sans (يدعم العربي والإنجليزي) */
@@ -45,15 +48,13 @@
     main { width: 100%; max-width: 440px; text-align: center; }
 
     /* الإلكترون */
-    .mascot { overflow: visible; width: 168px; height: 168px; margin: 6px auto 4px; animation: bob 3.2s ease-in-out infinite; }
+    .mascot { display: block; width: 168px; height: auto; margin: 6px auto 4px; animation: bob 3.2s ease-in-out infinite; filter: drop-shadow(0 10px 14px rgba(20,90,40,.18)); }
     @keyframes bob { 50% { transform: translateY(-8px) rotate(-2deg); } }
-    .lid { transform-box: fill-box; transform-origin: top; animation: blink 4.6s infinite; }
-    @keyframes blink { 0%, 93%, 100% { transform: scaleY(0); } 96% { transform: scaleY(1); } }
-    .shadow { width: 96px; height: 14px; margin: -30px auto 18px; border-radius: 50%; background: #1b2a4a; opacity: .1; filter: blur(4px); animation: shadow 3.2s ease-in-out infinite; }
+    .shadow { width: 96px; height: 14px; margin: -2px auto 18px; border-radius: 50%; background: #1b2a4a; opacity: .1; filter: blur(4px); animation: shadow 3.2s ease-in-out infinite; }
     @keyframes shadow { 50% { transform: scaleX(.82); opacity: .07; } }
 
     h1 { font-size: 40px; font-weight: 800; letter-spacing: .5px; line-height: 1.1; }
-    h1 .o2 { color: var(--blue); }
+    h1 .o2 { color: #1f9a46; }
     .tag { margin-top: 8px; font-size: 17px; font-weight: 500; color: var(--soft); line-height: 1.6; }
     .by { display: inline-block; margin-top: 12px; padding: 6px 16px; border-radius: 999px; font-size: 15px; font-weight: 700;
           background: #fff; color: var(--ink); box-shadow: 0 4px 14px rgba(20,33,61,.07); }
@@ -111,31 +112,8 @@
   <i class="atom-dot" style="width:9px;height:9px;background:#ef476f;top:30%;right:14%;animation-delay:-7s"></i>
 
   <main>
-    <!-- الإلكترون: نفس شخصية الفيديوهات -->
-    <svg class="mascot" viewBox="-200 -200 400 400" role="img" aria-label="إلكترون OTwo يلوّح">
-      <defs>
-        <radialGradient id="body" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#8fc3ff"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e4fb8"/></radialGradient>
-        <radialGradient id="cheek"><stop offset="0" stop-color="#ff7aa8" stop-opacity=".55"/><stop offset="1" stop-color="#ff7aa8" stop-opacity="0"/></radialGradient>
-        <radialGradient id="iris" cx="40%" cy="35%"><stop offset="0" stop-color="#7a4a22"/><stop offset="1" stop-color="#2b170a"/></radialGradient>
-      </defs>
-      <path d="M-185 14 A185 52 -12 0 1 185 -14" fill="none" stroke="#f5b82e" stroke-width="13" stroke-linecap="round" opacity=".7" transform="translate(0 62)"/>
-      <g>
-        <!-- الذراع تدور حول الكتف (118,10) فتبقى متصلة بالجسم -->
-        <animateTransform attributeName="transform" type="rotate" dur="2.8s" repeatCount="indefinite"
-          values="0 118 10; 0 118 10; -18 118 10; 12 118 10; -18 118 10; 12 118 10; 0 118 10"
-          keyTimes="0; 0.4; 0.52; 0.64; 0.76; 0.88; 1" calcMode="spline"
-          keySplines="0 0 1 1; .45 0 .55 1; .45 0 .55 1; .45 0 .55 1; .45 0 .55 1; .45 0 .55 1"/>
-        <path d="M100 18 Q165 -20 170 -95" stroke="#2c66d6" stroke-width="28" stroke-linecap="round" fill="none"/><circle cx="170" cy="-102" r="21" fill="#3b82f6"/>
-      </g>
-      <path d="M-118 20 Q-150 60 -160 105" stroke="#2c66d6" stroke-width="28" stroke-linecap="round" fill="none"/><circle cx="-161" cy="112" r="21" fill="#3b82f6"/>
-      <circle r="135" fill="url(#body)"/>
-      <ellipse cx="-52" cy="-70" rx="38" ry="22" fill="#fff" opacity=".55" transform="rotate(-30 -52 -70)"/>
-      <ellipse cx="-82" cy="40" rx="30" ry="18" fill="url(#cheek)"/><ellipse cx="82" cy="40" rx="30" ry="18" fill="url(#cheek)"/>
-      <g transform="translate(-46 -12)"><ellipse rx="38" ry="44" fill="#fff"/><circle r="23" fill="url(#iris)"/><circle r="12" fill="#0d0703"/><circle cx="-8" cy="-9" r="6" fill="#fff"/><rect class="lid" x="-41" y="-48" width="82" height="96" fill="#3b82f6"/></g>
-      <g transform="translate(46 -12)"><ellipse rx="38" ry="44" fill="#fff"/><circle r="23" fill="url(#iris)"/><circle r="12" fill="#0d0703"/><circle cx="-8" cy="-9" r="6" fill="#fff"/><rect class="lid" x="-41" y="-48" width="82" height="96" fill="#3b82f6"/></g>
-      <path d="M-34 48 Q0 80 34 48" stroke="#5a1430" stroke-width="10" stroke-linecap="round" fill="none"/>
-      <path d="M185 -14 A185 52 -12 0 1 -185 14" fill="none" stroke="#f5b82e" stroke-width="13" stroke-linecap="round" transform="translate(0 62)"/>
-    </svg>
+    <!-- شعار OTwo -->
+    <img class="mascot" src="logo.png" alt="شعار OTwo" width="168" height="187" />
     <div class="shadow"></div>
 
     <h1><span class="o2">O</span>Two</h1>
