@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مراجعة الفيديو · OTwo</title>
+<link rel="icon" href="../favicon.png?v=5">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"Alan Sans";src:url("../fonts/AlanSans-Medium.woff2") format("woff2");font-weight:500;font-display:block}
+@font-face{font-family:"Alan Sans";src:url("../fonts/AlanSans-Bold.woff2") format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:"Alan Sans";src:url("../fonts/AlanSans-ExtraBold.woff2") format("woff2");font-weight:800;font-display:block}
+:root{--g:#1f9a46;--gd:#167a37;--bg:#f4f7f2;--card:#fff;--ink:#1d2a22;--mute:#6b7a70;--line:#e2e9e3;--red:#e5484d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Alan Sans";font-weight:500}
+button,input,textarea,select{font-family:"Alan Sans";font-weight:700;color:inherit}
+button{cursor:pointer;border:0;border-radius:14px;padding:10px 14px;font-size:15px;background:#eef3ef;transition:transform .1s,background .2s}
+button:active{transform:scale(.96)}
+button.primary{background:var(--g);color:#fff}
+button.primary:hover{background:var(--gd)}
+button.danger{background:#fdecec;color:var(--red)}
+button.on{background:var(--ink);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:14px 14px 120px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+header img{width:40px;height:40px;object-fit:contain}
+header h1{font-size:20px;margin:0;font-weight:800}
+header .sub{color:var(--mute);font-size:13px}
+.pick{background:var(--card);border:2px dashed #b9d6c1;border-radius:24px;padding:40px 18px;text-align:center}
+.pick h2{margin:0 0 8px;font-size:22px;font-weight:800}
+.pick p{color:var(--mute);margin:0 0 18px;line-height:1.8}
+.pick label{display:inline-block;background:var(--g);color:#fff;border-radius:16px;padding:14px 26px;font-weight:800;font-size:17px;cursor:pointer}
+.pick input{display:none}
+.layout{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.4fr) minmax(320px,1fr)}}
+.card{background:var(--card);border-radius:22px;padding:12px;box-shadow:0 2px 10px rgba(20,60,35,.06)}
+.stageBox{display:flex;justify-content:center;background:#10160f;border-radius:16px;overflow:hidden}
+.stage{position:relative;width:100%}
+.stage video,.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage canvas{touch-action:none;pointer-events:none}
+.stage.drawing canvas{pointer-events:auto;cursor:crosshair}
+.stage.drawing{outline:3px solid #ffd43b;outline-offset:-3px}
+.bar{position:relative;height:34px;margin:10px 4px 2px}
+.bar input{position:absolute;inset:0;width:100%;margin:0;direction:ltr;accent-color:var(--g)}
+.marks{position:absolute;left:0;right:0;top:-2px;height:8px;pointer-events:none;direction:ltr}
+.marks i{position:absolute;width:6px;height:8px;border-radius:3px;background:var(--red);transform:translateX(-3px)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.time{direction:ltr;font-variant-numeric:tabular-nums;font-weight:800;min-width:118px;text-align:center;background:#eef3ef;border-radius:12px;padding:9px 10px;font-size:15px}
+.big{font-size:17px;padding:13px 18px;border-radius:16px}
+.grow{flex:1}
+.composer{display:none;margin-top:12px;border:2px solid var(--g);border-radius:18px;padding:12px;background:#f7fcf8}
+.composer.show{display:block}
+.composer .at{font-weight:800;color:var(--g);margin-bottom:8px}
+textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:16px;font-weight:500;resize:vertical;line-height:1.7;background:#fff}
+textarea:focus{outline:2px solid var(--g)}
+.dot{width:26px;height:26px;border-radius:50%;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.dot.sel{box-shadow:0 0 0 3px var(--ink)}
+.hint{color:var(--mute);font-size:13px;line-height:1.8;margin-top:8px}
+.notesHead{display:flex;align-items:center;justify-content:space-between;margin:2px 4px 10px}
+.notesHead h2{margin:0;font-size:18px;font-weight:800}
+.count{background:var(--g);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
+.note{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:16px;margin-bottom:8px;background:#fff}
+.note .t{direction:ltr;background:var(--red);color:#fff;border-radius:10px;padding:5px 9px;font-weight:800;font-size:14px;white-space:nowrap}
+.note .body{flex:1;min-width:0}
+.note .txt{white-space:pre-wrap;word-wrap:break-word;line-height:1.7}
+.note .txt.empty{color:var(--mute)}
+.note img{width:100%;max-width:200px;border-radius:10px;margin-top:6px;display:block}
+.note .acts{display:flex;flex-direction:column;gap:6px}
+.note .acts button{padding:6px 10px;font-size:13px;border-radius:10px}
+.empty{color:var(--mute);text-align:center;padding:24px 8px;line-height:1.9}
+.foot{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(244,247,242,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:none}
+.foot.show{display:block}
+.foot .in{max-width:1180px;margin:0 auto;display:flex;gap:8px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:14px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../logo.png?v=5" alt="OTwo">
+    <div><h1>مراجعة الفيديو</h1><div class="sub">وقّف عند أي لحظة واكتب ملاحظتك أو ارسم على الفريم</div></div>
+  </header>
+
+  <div id="pick" class="pick">
+    <h2>اختار الفيديو اللي عايز تراجعه</h2>
+    <p>الفيديو بيفضل على جهازك ومش بيترفع على أي مكان.<br>وملاحظاتك بتتحفظ تلقائي لو قفلت الصفحة.</p>
+    <label>اختار الفيديو 🎬<input id="file" type="file" accept="video/*"></label>
+  </div>
+
+  <div id="app" class="layout hidden">
+    <div class="card">
+      <div class="stageBox"><div id="stage" class="stage">
+        <video id="v" playsinline preload="auto"></video>
+        <canvas id="cv"></canvas>
+      </div></div>
+      <div class="bar"><div id="marks" class="marks"></div><input id="seek" type="range" min="0" max="1000" value="0" step="1"></div>
+      <div class="row" style="direction:ltr;justify-content:center">
+        <button id="b1m" title="رجوع ثانية">-1s</button>
+        <button id="bfm" title="فريم لورا">◂</button>
+        <button id="play" class="primary big" style="min-width:64px">▶</button>
+        <button id="bfp" title="فريم لقدام">▸</button>
+        <button id="b1p" title="قدام ثانية">+1s</button>
+        <div id="time" class="time">0:00.0 / 0:00.0</div>
+        <select id="rate" style="border:0;border-radius:12px;padding:9px;background:#eef3ef"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button id="addNote" class="primary big grow">✍️ سجّل ملاحظة هنا</button>
+      </div>
+
+      <div id="composer" class="composer">
+        <div id="at" class="at">ملاحظة عند 0:00.0</div>
+        <textarea id="txt" placeholder="اكتب أو اتكلم: إيه اللي عايز يتغير هنا؟"></textarea>
+        <div class="row" style="margin-top:8px">
+          <button id="mic" title="اتكلم وهو يكتب">🎙️ اتكلم</button>
+          <button id="draw">✏️ ارسم على الفريم</button>
+          <span id="drawTools" class="row hidden">
+            <button class="dot sel" data-c="#e5484d" style="background:#e5484d"></button>
+            <button class="dot" data-c="#ffd43b" style="background:#ffd43b"></button>
+            <button class="dot" data-c="#2f9e44" style="background:#2f9e44"></button>
+            <button class="dot" data-c="#ffffff" style="background:#fff"></button>
+            <button id="undo">↶ تراجع</button>
+            <button id="clear">مسح الرسم</button>
+          </span>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <button id="save" class="primary big grow">حفظ الملاحظة ✓</button>
+          <button id="cancel" class="big">إلغاء</button>
+        </div>
+        <div class="hint">على الموبايل: دوس على المايك اللي في الكيبورد واتكلم. وعلى الكمبيوتر: Enter يحفظ، وShift+Enter سطر جديد.</div>
+      </div>
+      <div class="hint" id="keysHint">اختصارات الكمبيوتر: المسافة تشغيل/إيقاف · Enter ملاحظة جديدة · الأسهم ±1 ثانية · الفاصلة والنقطة فريم بفريم</div>
+    </div>
+
+    <div class="card">
+      <div class="notesHead"><h2>ملاحظاتك</h2><span id="count" class="count">0</span></div>
+      <div id="list"></div>
+    </div>
+  </div>
+</div>
+
+<div id="foot" class="foot"><div class="in">
+  <button id="export" class="primary big grow">✅ خلصت · صدّر الملاحظات</button>
+  <button id="other" class="big" title="فيديو تاني">🎬</button>
+</div></div>
+<div id="toast" class="toast"></div>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var v=$("v"), cv=$("cv"), ctx=cv.getContext("2d"), stage=$("stage");
+  var notes=[], meta=null, key=null, editing=null, strokes=[], cur=null, color="#e5484d", drawOn=false, FPS=30;
+
+  function fmt(t){ t=Math.max(0,t||0); var m=Math.floor(t/60), s=t-m*60; return m+":"+(s<10?"0":"")+s.toFixed(1); }
+  function toast(m){ var e=$("toast"); e.textContent=m; e.classList.add("show"); clearTimeout(toast.t); toast.t=setTimeout(function(){e.classList.remove("show");},2200); }
+  function store(){ try{ localStorage.setItem(key, JSON.stringify(notes)); }catch(e){} }
+  function load(){ try{ var s=localStorage.getItem(key); return s?JSON.parse(s):[]; }catch(e){ return []; } }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  $("file").addEventListener("change", function(e){
+    var f=e.target.files[0]; if(!f) return;
+    if(v.src) URL.revokeObjectURL(v.src);
+    v.src=URL.createObjectURL(f);
+    meta={name:f.name,size:f.size};
+    v.addEventListener("loadedmetadata", function once(){
+      v.removeEventListener("loadedmetadata", once);
+      meta.duration=+v.duration.toFixed(2); meta.width=v.videoWidth; meta.height=v.videoHeight;
+      key="otwo-review:"+f.name+":"+f.size;
+      notes=load();
+      cv.width=v.videoWidth; cv.height=v.videoHeight;
+      $("pick").classList.add("hidden"); $("app").classList.remove("hidden"); $("foot").classList.add("show");
+      fit();
+      render();
+      if(notes.length) toast("رجعتلك "+notes.length+" ملاحظة من المرة اللي فاتت");
+    });
+  });
+  $("other").onclick=function(){ $("file").value=""; $("file").click(); };
+
+  function fit(){
+    if(!meta||!meta.width) return;
+    var ar=meta.width/meta.height, box=stage.parentNode.clientWidth;
+    var maxH=Math.max(260, window.innerHeight*(window.innerWidth<900?(editing?0.42:0.55):0.72));
+    var w=Math.min(box, maxH*ar);
+    stage.style.width=w+"px"; stage.style.height=(w/ar)+"px";
+  }
+  window.addEventListener("resize", fit);
+
+  // playback
+  function upd(){
+    $("time").textContent=fmt(v.currentTime)+" / "+fmt(v.duration);
+    if(!seeking && v.duration) $("seek").value=Math.round(v.currentTime/v.duration*1000);
+    $("play").textContent=v.paused?"▶":"❚❚";
+  }
+  var seeking=false;
+  v.addEventListener("timeupdate",upd); v.addEventListener("play",upd); v.addEventListener("pause",upd); v.addEventListener("seeked",upd);
+  $("seek").addEventListener("input",function(){ seeking=true; v.currentTime=this.value/1000*v.duration; });
+  $("seek").addEventListener("change",function(){ seeking=false; });
+  function toggle(){ if(editing) return; v.paused?v.play():v.pause(); }
+  function step(d){ v.pause(); v.currentTime=Math.min(v.duration,Math.max(0,v.currentTime+d)); }
+  $("play").onclick=toggle; v.onclick=toggle;
+  $("b1m").onclick=function(){step(-1);}; $("b1p").onclick=function(){step(1);};
+  $("bfm").onclick=function(){step(-1/FPS);}; $("bfp").onclick=function(){step(1/FPS);};
+  $("rate").onchange=function(){ v.playbackRate=+this.value; };
+
+  // drawing
+  function redraw(){
+    ctx.clearRect(0,0,cv.width,cv.height);
+    var all=cur?strokes.concat([cur]):strokes;
+    all.forEach(function(s){
+      if(!s.p.length) return;
+      ctx.strokeStyle=s.c; ctx.lineWidth=s.w*cv.width; ctx.lineCap="round"; ctx.lineJoin="round";
+      ctx.shadowColor="rgba(0,0,0,.35)"; ctx.shadowBlur=cv.width*0.004;
+      ctx.beginPath(); ctx.moveTo(s.p[0][0]*cv.width,s.p[0][1]*cv.height);
+      for(var i=1;i<s.p.length;i++) ctx.lineTo(s.p[i][0]*cv.width,s.p[i][1]*cv.height);
+      if(s.p.length===1) ctx.lineTo(s.p[0][0]*cv.width+0.1,s.p[0][1]*cv.height);
+      ctx.stroke();
+    });
+    ctx.shadowBlur=0;
+  }
+  function pt(e){ var r=cv.getBoundingClientRect(); return [ +((e.clientX-r.left)/r.width).toFixed(4), +((e.clientY-r.top)/r.height).toFixed(4) ]; }
+  cv.addEventListener("pointerdown",function(e){ if(!drawOn) return; cv.setPointerCapture(e.pointerId); cur={c:color,w:0.009,p:[pt(e)]}; redraw(); e.preventDefault(); });
+  cv.addEventListener("pointermove",function(e){ if(!cur) return; cur.p.push(pt(e)); redraw(); });
+  function endStroke(){ if(cur){ strokes.push(cur); cur=null; redraw(); } }
+  cv.addEventListener("pointerup",endStroke); cv.addEventListener("pointercancel",endStroke);
+  function setDraw(on){
+    drawOn=on; stage.classList.toggle("drawing",on);
+    $("draw").classList.toggle("on",on); $("draw").textContent=on?"✏️ بترسم دلوقتي":"✏️ ارسم على الفريم";
+    $("drawTools").classList.toggle("hidden",!on);
+  }
+  $("draw").onclick=function(){ v.pause(); setDraw(!drawOn); if(drawOn){ document.activeElement.blur(); stage.scrollIntoView({behavior:"smooth",block:"start"}); } };
+  Array.prototype.forEach.call(document.querySelectorAll(".dot"),function(b){
+    b.onclick=function(){ color=b.dataset.c; document.querySelectorAll(".dot").forEach(function(x){x.classList.remove("sel");}); b.classList.add("sel"); };
+  });
+  $("undo").onclick=function(){ strokes.pop(); redraw(); };
+  $("clear").onclick=function(){ strokes=[]; redraw(); };
+
+  // composer
+  function seekTo(t){ return new Promise(function(res){ if(Math.abs(v.currentTime-t)<0.01){res();return;} var done=function(){v.removeEventListener("seeked",done);res();}; v.addEventListener("seeked",done); v.currentTime=t; }); }
+  function openComposer(n){
+    v.pause();
+    editing=n||{id:Date.now().toString(36),time:+v.currentTime.toFixed(2),text:"",strokes:[]};
+    strokes=JSON.parse(JSON.stringify(editing.strokes||[])); cur=null;
+    seekTo(editing.time).then(redraw);
+    $("at").textContent=(n?"تعديل ملاحظة عند ":"ملاحظة عند ")+fmt(editing.time);
+    $("txt").value=editing.text||"";
+    $("composer").classList.add("show"); $("addNote").classList.add("hidden");
+    setDraw(false);
+    fit();
+    if(window.matchMedia("(pointer:fine)").matches) setTimeout(function(){ $("txt").focus({preventScroll:true}); },50);
+    stage.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  function closeComposer(){
+    stopMic(); editing=null; strokes=[]; cur=null; redraw(); setDraw(false);
+    $("composer").classList.remove("show"); $("addNote").classList.remove("hidden");
+    fit();
+  }
+  function snapshot(){
+    var W=Math.min(meta.width, meta.width>=meta.height?960:540), H=Math.round(W*meta.height/meta.width);
+    var c=document.createElement("canvas"); c.width=W; c.height=H; var x=c.getContext("2d");
+    try{ x.drawImage(v,0,0,W,H); }catch(e){}
+    x.drawImage(cv,0,0,W,H);
+    try{ return c.toDataURL("image/jpeg",0.72); }catch(e){ return null; }
+  }
+  $("addNote").onclick=function(){ openComposer(); };
+  $("cancel").onclick=closeComposer;
+  $("save").onclick=function(){
+    var text=$("txt").value.trim();
+    if(!text && !strokes.length){ toast("اكتب ملاحظة أو ارسم الأول"); return; }
+    editing.text=text; editing.strokes=strokes.slice(); editing.image=snapshot();
+    var i=notes.findIndex(function(n){return n.id===editing.id;});
+    if(i<0) notes.push(editing); else notes[i]=editing;
+    notes.sort(function(a,b){return a.time-b.time;});
+    store(); closeComposer(); render(); toast("اتحفظت ✓");
+  };
+  $("txt").addEventListener("keydown",function(e){ if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&window.matchMedia("(pointer:fine)").matches){ e.preventDefault(); $("save").click(); } if(e.key==="Escape") closeComposer(); });
+
+  // speech (optional)
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition, rec=null;
+  if(!SR) $("mic").classList.add("hidden");
+  function stopMic(){ if(rec){ try{rec.stop();}catch(e){} rec=null; $("mic").classList.remove("on"); $("mic").textContent="🎙️ اتكلم"; } }
+  $("mic").onclick=function(){
+    if(rec){ stopMic(); return; }
+    rec=new SR(); rec.lang="ar-EG"; rec.interimResults=false; rec.continuous=true;
+    var base=$("txt").value;
+    rec.onresult=function(e){ var s=""; for(var i=0;i<e.results.length;i++) s+=e.results[i][0].transcript+" "; $("txt").value=(base?base+" ":"")+s.trim(); };
+    rec.onerror=function(){ toast("المايك مش شغال هنا، استخدم مايك الكيبورد"); stopMic(); };
+    rec.onend=function(){ stopMic(); };
+    try{ rec.start(); $("mic").classList.add("on"); $("mic").textContent="⏹ وقّف"; }catch(e){ stopMic(); }
+  };
+
+  // list
+  function render(){
+    $("count").textContent=notes.length;
+    var m=$("marks"); m.innerHTML="";
+    notes.forEach(function(n){ if(!v.duration) return; var i=document.createElement("i"); i.style.left=(n.time/v.duration*100)+"%"; m.appendChild(i); });
+    var L=$("list");
+    if(!notes.length){ L.innerHTML='<div class="empty">لسه مفيش ملاحظات.<br>شغّل الفيديو، ولما تشوف حاجة عايز تغيرها دوس <b>سجّل ملاحظة هنا</b>.</div>'; return; }
+    L.innerHTML=notes.map(function(n){
+      return '<div class="note"><button class="t" data-seek="'+n.time+'">'+fmt(n.time)+'</button>'+
+        '<div class="body"><div class="txt'+(n.text?'':' empty')+'">'+(n.text?esc(n.text):'(رسمة بس)')+'</div>'+
+        (n.strokes&&n.strokes.length&&n.image?'<img src="'+n.image+'" alt="">':'')+'</div>'+
+        '<div class="acts"><button data-edit="'+n.id+'">تعديل</button><button class="danger" data-del="'+n.id+'">حذف</button></div></div>';
+    }).join("");
+  }
+  $("list").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    if(b.dataset.seek){ v.pause(); v.currentTime=+b.dataset.seek; window.scrollTo({top:0,behavior:"smooth"}); }
+    if(b.dataset.edit){ var n=notes.find(function(x){return x.id===b.dataset.edit;}); if(n) openComposer(JSON.parse(JSON.stringify(n))); }
+    if(b.dataset.del){ if(confirmDel(b)) { notes=notes.filter(function(x){return x.id!==b.dataset.del;}); store(); render(); } }
+  });
+  function confirmDel(b){ if(b.dataset.sure) return true; b.dataset.sure="1"; b.textContent="متأكد؟"; setTimeout(function(){ if(b.isConnected){ delete b.dataset.sure; b.textContent="حذف"; } },2500); return false; }
+
+  // export
+  $("export").onclick=function(){
+    if(!notes.length){ toast("مفيش ملاحظات لسه"); return; }
+    var out={tool:"otwo-video-review",version:1,exported_at:new Date().toISOString(),video:meta,
+      notes:notes.map(function(n,i){ return {n:i+1,time:n.time,time_text:fmt(n.time),text:n.text,has_drawing:!!(n.strokes&&n.strokes.length),drawing_strokes:n.strokes||[],frame_image:n.image||null}; })};
+    var name="review-notes-"+meta.name.replace(/\.[^.]+$/,"").replace(/[^\w؀-ۿ-]+/g,"_")+".json";
+    var blob=new Blob([JSON.stringify(out,null,1)],{type:"application/json"});
+    var file; try{ file=new File([blob],name,{type:"application/json"}); }catch(e){}
+    if(file && navigator.canShare && navigator.canShare({files:[file]})){
+      navigator.share({files:[file],title:"ملاحظات الفيديو"}).catch(function(){ download(blob,name); });
+    } else download(blob,name);
+  };
+  function download(blob,name){ var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000); toast("اتحفظ الملف · ارفعه في محادثة الدرس"); }
+
+  // keys
+  document.addEventListener("keydown",function(e){
+    if(!meta || /TEXTAREA|INPUT|SELECT/.test(document.activeElement.tagName)) return;
+    if(e.key===" "){ e.preventDefault(); toggle(); }
+    else if(e.key==="Enter"&&!editing){ e.preventDefault(); openComposer(); }
+    else if(e.key==="ArrowLeft"){ step(-1); } else if(e.key==="ArrowRight"){ step(1); }
+    else if(e.key===","){ step(-1/FPS); } else if(e.key==="."){ step(1/FPS); }
+  });
+})();
+</script>
+</body>
+</html>
