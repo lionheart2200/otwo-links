@@ -1,0 +1,862 @@
+[
+ {
+  "file": "ui/pop_01.mp3",
+  "category": "ui",
+  "name": "pop",
+  "seconds": 0.24,
+  "title": "The Best Bubble Pop Sound For Game and UI",
+  "creator": "el_boss",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/el_boss/sounds/669918"
+ },
+ {
+  "file": "ui/pop_02.mp3",
+  "category": "ui",
+  "name": "pop",
+  "seconds": 0.37,
+  "title": "Pop Sound",
+  "creator": "4udiopony",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/4udiopony/sounds/437122"
+ },
+ {
+  "file": "ui/pop_03.mp3",
+  "category": "ui",
+  "name": "pop",
+  "seconds": 0.16,
+  "title": "Bright Popping Sound",
+  "creator": "magicjoshua",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/magicjoshua/sounds/704169"
+ },
+ {
+  "file": "ui/pop_04.mp3",
+  "category": "ui",
+  "name": "pop",
+  "seconds": 0.57,
+  "title": "Popping Sound Made with Mouth",
+  "creator": "magicjoshua",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/magicjoshua/sounds/704170"
+ },
+ {
+  "file": "ui/whoosh_01.mp3",
+  "category": "ui",
+  "name": "whoosh",
+  "seconds": 0.5,
+  "title": "Swipe Whoosh",
+  "creator": "qubodup",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/qubodup/sounds/60007"
+ },
+ {
+  "file": "ui/whoosh_02.mp3",
+  "category": "ui",
+  "name": "whoosh",
+  "seconds": 0.52,
+  "title": "Swosh swoosh whoosh air sound, free, high quality",
+  "creator": "qubodup",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/qubodup/sounds/60026"
+ },
+ {
+  "file": "ui/whoosh_03.mp3",
+  "category": "ui",
+  "name": "whoosh",
+  "seconds": 0.55,
+  "title": "13th Whoosh Swing Sound",
+  "creator": "qubodup",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/qubodup/sounds/60000"
+ },
+ {
+  "file": "ui/whoosh_04.mp3",
+  "category": "ui",
+  "name": "whoosh",
+  "seconds": 0.63,
+  "title": "Backwards Whoosh",
+  "creator": "SlavicMagic",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/SlavicMagic/sounds/446010"
+ },
+ {
+  "file": "ui/whoosh_05.mp3",
+  "category": "ui",
+  "name": "whoosh",
+  "seconds": 0.76,
+  "title": "Whoosh Bamboo 4",
+  "creator": "Sadiquecat",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Sadiquecat/sounds/706679"
+ },
+ {
+  "file": "ui/ding_01.mp3",
+  "category": "ui",
+  "name": "ding",
+  "seconds": 0.57,
+  "title": "Ding 1",
+  "creator": "greenvwbeetle",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/greenvwbeetle/sounds/241288"
+ },
+ {
+  "file": "ui/ding_02.mp3",
+  "category": "ui",
+  "name": "ding",
+  "seconds": 0.71,
+  "title": "Elevator Ding",
+  "creator": "collierhs_colinlib",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/collierhs_colinlib/sounds/588718"
+ },
+ {
+  "file": "ui/ding_03.mp3",
+  "category": "ui",
+  "name": "ding",
+  "seconds": 1.31,
+  "title": "Thin bell ding 2",
+  "creator": "Khrinx",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Khrinx/sounds/333695"
+ },
+ {
+  "file": "ui/ding_04.mp3",
+  "category": "ui",
+  "name": "ding",
+  "seconds": 1.46,
+  "title": "Ding dong.wav",
+  "creator": "John Scott",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/John%20Scott/sounds/20553"
+ },
+ {
+  "file": "ui/click_01.mp3",
+  "category": "ui",
+  "name": "click",
+  "seconds": 0.13,
+  "title": "[Perc] Short Click/Snap Perc",
+  "creator": "waveplaySFX",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/waveplaySFX/sounds/399934"
+ },
+ {
+  "file": "ui/click_02.mp3",
+  "category": "ui",
+  "name": "click",
+  "seconds": 0.31,
+  "title": "Click 2.wav",
+  "creator": "ecfike",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ecfike/sounds/128919"
+ },
+ {
+  "file": "ui/click_03.mp3",
+  "category": "ui",
+  "name": "click",
+  "seconds": 0.44,
+  "title": "mouse-click-double-00.flac",
+  "creator": "pbimal",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/pbimal/sounds/534104"
+ },
+ {
+  "file": "ui/tick_01.mp3",
+  "category": "ui",
+  "name": "tick",
+  "seconds": 0.16,
+  "title": "clock-tick-01.flac",
+  "creator": "pbimal",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/pbimal/sounds/534094"
+ },
+ {
+  "file": "ui/tick_02.mp3",
+  "category": "ui",
+  "name": "tick",
+  "seconds": 1.15,
+  "title": "Clock Tick (Tik Tak)",
+  "creator": "KaosMakinesi",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/KaosMakinesi/sounds/403001"
+ },
+ {
+  "file": "ui/correct_01.mp3",
+  "category": "ui",
+  "name": "correct",
+  "seconds": 0.37,
+  "title": "correct",
+  "creator": "ertfelda",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ertfelda/sounds/243701"
+ },
+ {
+  "file": "ui/correct_02.mp3",
+  "category": "ui",
+  "name": "correct",
+  "seconds": 0.42,
+  "title": "ding.wav",
+  "creator": "mark205",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/mark205/sounds/580649"
+ },
+ {
+  "file": "ui/wrong_01.mp3",
+  "category": "ui",
+  "name": "wrong",
+  "seconds": 0.31,
+  "title": "Wrong Answer Buzzer",
+  "creator": "-Andreas",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/-Andreas/sounds/650842"
+ },
+ {
+  "file": "ui/stamp_01.mp3",
+  "category": "ui",
+  "name": "stamp",
+  "seconds": 0.57,
+  "title": "Stamp",
+  "creator": "kermite607",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/kermite607/sounds/362624"
+ },
+ {
+  "file": "ui/magic_01.mp3",
+  "category": "ui",
+  "name": "magic",
+  "seconds": 0.26,
+  "title": "Menu FX 01",
+  "creator": "Nightflame",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Nightflame/sounds/397604"
+ },
+ {
+  "file": "ui/magic_02.mp3",
+  "category": "ui",
+  "name": "magic",
+  "seconds": 1.2,
+  "title": "Fantasy_ui_Button_2.wav",
+  "creator": "ZenithInfinitiveStudios",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ZenithInfinitiveStudios/sounds/376746"
+ },
+ {
+  "file": "ui/boing_01.mp3",
+  "category": "ui",
+  "name": "boing",
+  "seconds": 0.39,
+  "title": "jump boing",
+  "creator": "1bob",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/1bob/sounds/717769"
+ },
+ {
+  "file": "ui/boing_02.mp3",
+  "category": "ui",
+  "name": "boing",
+  "seconds": 0.5,
+  "title": "Boing Spring Mouth harp downward 1.wav",
+  "creator": "pan14",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/pan14/sounds/334031"
+ },
+ {
+  "file": "ui/typing_01.mp3",
+  "category": "ui",
+  "name": "typing",
+  "seconds": 0.44,
+  "title": "keyboard5.wav",
+  "creator": "jim-ph",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/jim-ph/sounds/194799"
+ },
+ {
+  "file": "ui/shutter_01.mp3",
+  "category": "ui",
+  "name": "shutter",
+  "seconds": 0.34,
+  "title": "Camera Shutter",
+  "creator": "roachpowder",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/roachpowder/sounds/170229"
+ },
+ {
+  "file": "lab/bubbles_02.mp3",
+  "category": "lab",
+  "name": "bubbles",
+  "seconds": 0.42,
+  "title": "Bubbles_Single3.wav",
+  "creator": "BMacZero",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/BMacZero/sounds/96126"
+ },
+ {
+  "file": "lab/bubbles_03.mp3",
+  "category": "lab",
+  "name": "bubbles",
+  "seconds": 0.44,
+  "title": "Bubbles_Single2.wav",
+  "creator": "BMacZero",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/BMacZero/sounds/96125"
+ },
+ {
+  "file": "lab/boiling_01.mp3",
+  "category": "lab",
+  "name": "boiling",
+  "seconds": 3.32,
+  "title": "Boiling Water | Short.mp3",
+  "creator": "Bricklover",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Bricklover/sounds/532735"
+ },
+ {
+  "file": "lab/fizz_01.mp3",
+  "category": "lab",
+  "name": "fizz",
+  "seconds": 0.52,
+  "title": "Carbonation Release and Fizz.wav",
+  "creator": "baidonovan",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/baidonovan/sounds/187332"
+ },
+ {
+  "file": "lab/fizz_02.mp3",
+  "category": "lab",
+  "name": "fizz",
+  "seconds": 1.36,
+  "title": "Open bottle cap",
+  "creator": "Kinoton",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Kinoton/sounds/347007"
+ },
+ {
+  "file": "lab/pour_01.mp3",
+  "category": "lab",
+  "name": "pour",
+  "seconds": 1.33,
+  "title": "Pouring liquid Mastered_mixdown.mp3",
+  "creator": "12065137",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/12065137/sounds/502458"
+ },
+ {
+  "file": "lab/pour_02.mp3",
+  "category": "lab",
+  "name": "pour",
+  "seconds": 1.88,
+  "title": "pouring liquid into a cup.wav",
+  "creator": "nuncaconoci",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/nuncaconoci/sounds/693092"
+ },
+ {
+  "file": "lab/pour_03.mp3",
+  "category": "lab",
+  "name": "pour",
+  "seconds": 2.87,
+  "title": "Pouring Liquid.wav",
+  "creator": "Dvideoguy",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Dvideoguy/sounds/207781"
+ },
+ {
+  "file": "lab/drop_01.mp3",
+  "category": "lab",
+  "name": "drop",
+  "seconds": 0.29,
+  "title": "Water Drop Sound.wav",
+  "creator": "metaepitome",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/metaepitome/sounds/165206"
+ },
+ {
+  "file": "lab/drop_02.mp3",
+  "category": "lab",
+  "name": "drop",
+  "seconds": 0.42,
+  "title": "water drop 1.aif",
+  "creator": "beskhu",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/beskhu/sounds/273870"
+ },
+ {
+  "file": "lab/drop_03.mp3",
+  "category": "lab",
+  "name": "drop",
+  "seconds": 0.31,
+  "title": "Single Water Drop",
+  "creator": "paespedro",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/paespedro/sounds/174718"
+ },
+ {
+  "file": "lab/glass_clink_01.mp3",
+  "category": "lab",
+  "name": "glass_clink",
+  "seconds": 0.21,
+  "title": "glass; clink; cheers .wav",
+  "creator": "viwright2112",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/viwright2112/sounds/630377"
+ },
+ {
+  "file": "lab/glass_clink_02.mp3",
+  "category": "lab",
+  "name": "glass_clink",
+  "seconds": 0.42,
+  "title": "Empty Beer Bottles Clinking, Clanking.wav",
+  "creator": "Fugeni",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Fugeni/sounds/416288"
+ },
+ {
+  "file": "lab/glass_clink_03.mp3",
+  "category": "lab",
+  "name": "glass_clink",
+  "seconds": 1.8,
+  "title": "Glass Clinking 2.mp3",
+  "creator": "antwash",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/antwash/sounds/118563"
+ },
+ {
+  "file": "lab/splash_01.mp3",
+  "category": "lab",
+  "name": "splash",
+  "seconds": 0.47,
+  "title": "Splash-eau-goudron1.wav",
+  "creator": "rombart",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/rombart/sounds/186748"
+ },
+ {
+  "file": "lab/splash_02.mp3",
+  "category": "lab",
+  "name": "splash",
+  "seconds": 1.12,
+  "title": "Water drop / Splash",
+  "creator": "bxyorna",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/bxyorna/sounds/410335"
+ },
+ {
+  "file": "lab/sizzle_01.mp3",
+  "category": "lab",
+  "name": "sizzle",
+  "seconds": 0.65,
+  "title": "Sizzle",
+  "creator": "roboroo",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/roboroo/sounds/436791"
+ },
+ {
+  "file": "lab/sizzle_02.mp3",
+  "category": "lab",
+  "name": "sizzle",
+  "seconds": 0.76,
+  "title": "Cigarette Sizzle 02",
+  "creator": "chaosportal",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/chaosportal/sounds/133449"
+ },
+ {
+  "file": "lab/ice_01.mp3",
+  "category": "lab",
+  "name": "ice",
+  "seconds": 0.63,
+  "title": "Ice Crack 1",
+  "creator": "j_p_higgins",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/j_p_higgins/sounds/262635"
+ },
+ {
+  "file": "lab/ice_02.mp3",
+  "category": "lab",
+  "name": "ice",
+  "seconds": 1.23,
+  "title": "Ice Crack 2",
+  "creator": "j_p_higgins",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/j_p_higgins/sounds/262634"
+ },
+ {
+  "file": "lab/fire_01.mp3",
+  "category": "lab",
+  "name": "fire",
+  "seconds": 4.13,
+  "title": "Waving Torch.wav",
+  "creator": "spookymodem",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/spookymodem/sounds/249809"
+ },
+ {
+  "file": "lab/fire_02.mp3",
+  "category": "lab",
+  "name": "fire",
+  "seconds": 0.89,
+  "title": "Match strike 01",
+  "creator": "scalywhale",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/scalywhale/sounds/423809"
+ },
+ {
+  "file": "lab/explosion_01.mp3",
+  "category": "lab",
+  "name": "explosion",
+  "seconds": 0.31,
+  "title": "explosion_small.wav",
+  "creator": "ReadeOnly",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ReadeOnly/sounds/186955"
+ },
+ {
+  "file": "lab/explosion_02.mp3",
+  "category": "lab",
+  "name": "explosion",
+  "seconds": 0.47,
+  "title": "soft explosion.wav",
+  "creator": "Tony B kksm",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Tony%20B%20kksm/sounds/80938"
+ },
+ {
+  "file": "lab/zap_01.mp3",
+  "category": "lab",
+  "name": "zap",
+  "seconds": 0.34,
+  "title": "Civilian Stun Gun 1/10s zap",
+  "creator": "AnthonyChan0",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/AnthonyChan0/sounds/264779"
+ },
+ {
+  "file": "lab/zap_02.mp3",
+  "category": "lab",
+  "name": "zap",
+  "seconds": 0.63,
+  "title": "Electricity.wav",
+  "creator": "danielpodlovics",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/danielpodlovics/sounds/530356"
+ },
+ {
+  "file": "lab/steam_01.mp3",
+  "category": "lab",
+  "name": "steam",
+  "seconds": 1.46,
+  "title": "Steam/hiss",
+  "creator": "wubitog",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/wubitog/sounds/234782"
+ },
+ {
+  "file": "write/pencil_01.mp3",
+  "category": "write",
+  "name": "pencil",
+  "seconds": 0.34,
+  "title": "Pencil writing on paper (1 stroke, Take A)",
+  "creator": "ani_music",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ani_music/sounds/632473"
+ },
+ {
+  "file": "write/pencil_02.mp3",
+  "category": "write",
+  "name": "pencil",
+  "seconds": 0.34,
+  "title": "Pencil writing on paper (1 stroke, Take B)",
+  "creator": "ani_music",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ani_music/sounds/632472"
+ },
+ {
+  "file": "write/marker_01.mp3",
+  "category": "write",
+  "name": "marker",
+  "seconds": 0.57,
+  "title": "Sharpie marker drawing circle 01.wav",
+  "creator": "elliott.klein",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/elliott.klein/sounds/321137"
+ },
+ {
+  "file": "write/paper_01.mp3",
+  "category": "write",
+  "name": "paper",
+  "seconds": 1.02,
+  "title": "Paper Rustle",
+  "creator": "BenjaminNelan",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/BenjaminNelan/sounds/353125"
+ },
+ {
+  "file": "write/paper_02.mp3",
+  "category": "write",
+  "name": "paper",
+  "seconds": 2.48,
+  "title": "Paper Rustle",
+  "creator": "OozerName",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/OozerName/sounds/677255"
+ },
+ {
+  "file": "hit/thud_01.mp3",
+  "category": "hit",
+  "name": "thud",
+  "seconds": 0.29,
+  "title": "Light Body thud (on clothing)",
+  "creator": "JonasTisell",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/JonasTisell/sounds/496187"
+ },
+ {
+  "file": "hit/thud_02.mp3",
+  "category": "hit",
+  "name": "thud",
+  "seconds": 0.44,
+  "title": "thud pint glass beer down on table wood knock door Vows.flac",
+  "creator": "kyles",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/kyles/sounds/454222"
+ },
+ {
+  "file": "hit/thud_03.mp3",
+  "category": "hit",
+  "name": "thud",
+  "seconds": 0.34,
+  "title": "Thud 4.wav",
+  "creator": "nebulasnails",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/nebulasnails/sounds/405535"
+ },
+ {
+  "file": "hit/crack_01.mp3",
+  "category": "hit",
+  "name": "crack",
+  "seconds": 0.39,
+  "title": "Egg Crack",
+  "creator": "davdud101",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/davdud101/sounds/150479"
+ },
+ {
+  "file": "hit/glass_break_01.mp3",
+  "category": "hit",
+  "name": "glass_break",
+  "seconds": 0.6,
+  "title": "Glass Break 2",
+  "creator": "unfa",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/unfa/sounds/221532"
+ },
+ {
+  "file": "people/laugh_01.mp3",
+  "category": "people",
+  "name": "laugh",
+  "seconds": 1.49,
+  "title": "funny kids 7 yeah",
+  "creator": "phantastonia",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/phantastonia/sounds/457917"
+ },
+ {
+  "file": "people/laugh_02.mp3",
+  "category": "people",
+  "name": "laugh",
+  "seconds": 2.59,
+  "title": "laugh6.wav",
+  "creator": "ondrosik",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ondrosik/sounds/171119"
+ },
+ {
+  "file": "people/applause_01.mp3",
+  "category": "people",
+  "name": "applause",
+  "seconds": 5.46,
+  "title": "Applause 1.wav",
+  "creator": "jayfrosting",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/jayfrosting/sounds/333387"
+ },
+ {
+  "file": "people/gasp_01.mp3",
+  "category": "people",
+  "name": "gasp",
+  "seconds": 0.47,
+  "title": "Male Gasp 1.wav",
+  "creator": "jawbutch",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/jawbutch/sounds/344407"
+ },
+ {
+  "file": "animals/chicken_01.mp3",
+  "category": "animals",
+  "name": "chicken",
+  "seconds": 0.76,
+  "title": "Chicken clucking 2",
+  "creator": "MBPL",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/MBPL/sounds/668804"
+ },
+ {
+  "file": "animals/chicken_02.mp3",
+  "category": "animals",
+  "name": "chicken",
+  "seconds": 1.02,
+  "title": "Chicken clucking 3",
+  "creator": "MBPL",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/MBPL/sounds/668803"
+ },
+ {
+  "file": "animals/chicken_03.mp3",
+  "category": "animals",
+  "name": "chicken",
+  "seconds": 1.2,
+  "title": "Chicken Single Alarm Call",
+  "creator": "Rudmer_Rotteveel",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Rudmer_Rotteveel/sounds/316920"
+ },
+ {
+  "file": "animals/rooster_01.mp3",
+  "category": "animals",
+  "name": "rooster",
+  "seconds": 1.75,
+  "title": "Rooster Crow 2",
+  "creator": "BenjaminNelan",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/BenjaminNelan/sounds/435507"
+ },
+ {
+  "file": "animals/rooster_02.mp3",
+  "category": "animals",
+  "name": "rooster",
+  "seconds": 1.96,
+  "title": "Rooster Crowing",
+  "creator": "LoafDV",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/LoafDV/sounds/385820"
+ },
+ {
+  "file": "animals/cat_01.mp3",
+  "category": "animals",
+  "name": "cat",
+  "seconds": 0.57,
+  "title": "Cat meow 1",
+  "creator": "fthgurdy",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/fthgurdy/sounds/528197"
+ },
+ {
+  "file": "animals/cat_02.mp3",
+  "category": "animals",
+  "name": "cat",
+  "seconds": 0.55,
+  "title": "Cat meows 04",
+  "creator": "fthgurdy",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/fthgurdy/sounds/528190"
+ },
+ {
+  "file": "animals/dog_01.mp3",
+  "category": "animals",
+  "name": "dog",
+  "seconds": 0.29,
+  "title": "Single Dog Bark",
+  "creator": "kwahmah_02",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/kwahmah_02/sounds/277058"
+ },
+ {
+  "file": "animals/dog_02.mp3",
+  "category": "animals",
+  "name": "dog",
+  "seconds": 0.55,
+  "title": "Dog Bark 3.wav",
+  "creator": "esperri",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/esperri/sounds/118963"
+ },
+ {
+  "file": "animals/cow_01.mp3",
+  "category": "animals",
+  "name": "cow",
+  "seconds": 1.46,
+  "title": "Cow Moo",
+  "creator": "invertedturtle",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/invertedturtle/sounds/546481"
+ },
+ {
+  "file": "animals/sheep_01.mp3",
+  "category": "animals",
+  "name": "sheep",
+  "seconds": 0.68,
+  "title": "sheep 1",
+  "creator": "esperar",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/esperar/sounds/171152"
+ },
+ {
+  "file": "animals/duck_01.mp3",
+  "category": "animals",
+  "name": "duck",
+  "seconds": 0.18,
+  "title": "Soft Duck Quack",
+  "creator": "Owen_Garcia",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Owen_Garcia/sounds/719105"
+ },
+ {
+  "file": "animals/bird_01.mp3",
+  "category": "animals",
+  "name": "bird",
+  "seconds": 0.34,
+  "title": "Single Bird Chirp",
+  "creator": "alegemaate",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/alegemaate/sounds/233255"
+ },
+ {
+  "file": "animals/bird_02.mp3",
+  "category": "animals",
+  "name": "bird",
+  "seconds": 0.99,
+  "title": "Single Bird Chirp 2",
+  "creator": "alegemaate",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/alegemaate/sounds/233254"
+ },
+ {
+  "file": "animals/frog_01.mp3",
+  "category": "animals",
+  "name": "frog",
+  "seconds": 0.47,
+  "title": "Frog.ogg",
+  "creator": "egomassive",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/egomassive/sounds/536759"
+ },
+ {
+  "file": "animals/donkey_01.mp3",
+  "category": "animals",
+  "name": "donkey",
+  "seconds": 1.54,
+  "title": "Donkey Bray",
+  "creator": "StarNinjas37",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/StarNinjas37/sounds/560692"
+ },
+ {
+  "file": "animals/crow_01.mp3",
+  "category": "animals",
+  "name": "crow",
+  "seconds": 0.39,
+  "title": "SquawkSFX.mp3",
+  "creator": "JackWilDesign",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/JackWilDesign/sounds/607902"
+ }
+]
