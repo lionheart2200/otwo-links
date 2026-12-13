@@ -858,5 +858,135 @@
   "creator": "JackWilDesign",
   "license": "CC0 1.0",
   "source": "https://freesound.org/people/JackWilDesign/sounds/607902"
+ },
+ {
+  "file": "hit/gavel_01.mp3",
+  "category": "hit",
+  "name": "gavel",
+  "seconds": 1.33,
+  "title": "Gavel on wooden desk",
+  "creator": "Aerny",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Aerny/sounds/618138"
+ },
+ {
+  "file": "ui/cash_01.mp3",
+  "category": "ui",
+  "name": "cash",
+  "seconds": 0.99,
+  "title": "Cash register",
+  "creator": "MaoDin204",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/MaoDin204/sounds/721774"
+ },
+ {
+  "file": "ui/bell_01.mp3",
+  "category": "ui",
+  "name": "bell",
+  "seconds": 1.65,
+  "title": "Shop door bell.wav",
+  "creator": "775noise",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/775noise/sounds/494565"
+ },
+ {
+  "file": "people/run_01.mp3",
+  "category": "people",
+  "name": "run",
+  "seconds": 1.33,
+  "title": "Funny Running Footsteps Slip into Glass Bottles and Crash.wav",
+  "creator": "WannyManny",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/WannyManny/sounds/609936"
+ },
+ {
+  "file": "hit/chain_01.mp3",
+  "category": "hit",
+  "name": "chain",
+  "seconds": 0.84,
+  "title": "Chain rattling",
+  "creator": "georgesavic",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/georgesavic/sounds/593458"
+ },
+ {
+  "file": "ui/stretch_01.mp3",
+  "category": "ui",
+  "name": "stretch",
+  "seconds": 0.94,
+  "title": "Stretch - Medium",
+  "creator": "stevenmaertens",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/stevenmaertens/sounds/676987"
+ },
+ {
+  "file": "hit/door_01.mp3",
+  "category": "hit",
+  "name": "door",
+  "seconds": 1.04,
+  "title": "Door closing, door closed",
+  "creator": "steinhyrningur",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/steinhyrningur/sounds/466864"
+ },
+ {
+  "file": "hit/clank_01.mp3",
+  "category": "hit",
+  "name": "clank",
+  "seconds": 0.94,
+  "title": "metal-clanking-light.mp3",
+  "creator": "tomoisace",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/tomoisace/sounds/524130"
+ },
+ {
+  "file": "ui/rise_01.mp3",
+  "category": "ui",
+  "name": "rise",
+  "seconds": 1.04,
+  "title": "Whoosh D.mp3",
+  "creator": "DJmastah",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/DJmastah/sounds/130781"
+ },
+ {
+  "file": "ui/whoosh_06.mp3",
+  "category": "ui",
+  "name": "whoosh",
+  "seconds": 0.52,
+  "title": "Swosh swoosh whoosh air sound, free, high quality",
+  "creator": "qubodup",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/qubodup/sounds/60026"
+ },
+ {
+  "file": "people/footstep_01.mp3",
+  "category": "people",
+  "name": "footstep",
+  "seconds": 0.55,
+  "title": "Footsteps on Wooden Floor.aif",
+  "creator": "ftpalad",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/ftpalad/sounds/119914"
+ },
+ {
+  "file": "ui/jingle_01.mp3",
+  "category": "ui",
+  "name": "jingle",
+  "seconds": 4.05,
+  "title": "Ukulele short theme",
+  "creator": "Tetoszka",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/Tetoszka/sounds/537253"
+ },
+ {
+  "file": "ui/beep_01.mp3",
+  "category": "ui",
+  "name": "beep",
+  "seconds": 0.5,
+  "title": "c4_beep1.ogg",
+  "creator": "insanity54",
+  "license": "CC0 1.0",
+  "source": "https://freesound.org/people/insanity54/sounds/349655"
  }
 ]
