@@ -5,7 +5,7 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 const E={out:t=>1-Math.pow(1-t,3),in:t=>t*t*t,io:t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,
   back:t=>{const c=1.9;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2);}};
 const EFFECTS={fade:'ظهور هادي',pop:'بنطّة',stretch:'مط الكلمة',impact:'ضربة كبيرة',slam:'دخول سريع',mistake:'غلط: هزّة وشطب',
-  highlight:'هايلايتر',underline:'خط بالقلم',reveal:'كتابة بقناع',glow:'لمعان',crack:'انكسر',shatter:'يتفكك',heavy:'ثقيل',float:'خفيف يطير',melt:'يذوب',evaporate:'يتبخر'};
+  highlight:'هايلايتر',karaoke:'ترجمة كلمة بكلمة',underline:'خط بالقلم',reveal:'كتابة بقناع',glow:'لمعان',crack:'انكسر',shatter:'يتفكك',heavy:'ثقيل',float:'خفيف يطير',melt:'يذوب',evaporate:'يتبخر'};
 const NOJOIN='اأإآدذرزوؤةءى ';
 function stretchText(s,n){if(!n)return s;const L=[...s];let best=-1,mid=(L.length-1)/2,bd=1e9;
   for(let i=0;i<L.length-1;i++){if(NOJOIN.includes(L[i])||!/[\u0621-\u064A]/.test(L[i])||!/[\u0621-\u064A]/.test(L[i+1]))continue;const d=Math.abs(i-mid);if(d<bd){bd=d;best=i;}}
@@ -20,7 +20,8 @@ function build(layer,it){
   const n=pieceCount(it.fx),P=[];
   for(let i=0;i<n;i++){const o=document.createElement('div');o.style.cssText='position:absolute;left:0;top:0;width:0;height:0';
     const s=document.createElement('div');s.style.cssText='position:absolute;left:0;top:0;transform:translate(-50%,-50%);white-space:nowrap;direction:rtl;font-family:"Alan Sans",sans-serif;font-weight:900;line-height:1.35;padding:.12em .3em 0;border-radius:.3em';
-    s.textContent=it.text;if(it.fx==='crack')s.style.clipPath=CRACK[i];
+    if(it.fx==='karaoke'&&it.words){s.style.whiteSpace='normal';s.style.textAlign='center';s.style.maxWidth=(it.maxw||860)+'px';s.style.width='max-content';it.words.forEach(([wd],k)=>{const sp=document.createElement('span');sp.textContent=wd;sp.style.cssText='display:inline-block;margin:0 .14em;transition:none';s.appendChild(sp);});}
+    else s.textContent=it.text;if(it.fx==='crack')s.style.clipPath=CRACK[i];
     if(it.fx==='shatter'){const r=Math.floor(i/4),c=i%4;s.style.clipPath=`inset(${r*50}% ${100-(c+1)*25}% ${100-(r+1)*50}% ${c*25}%)`;}
     o.appendChild(s);w.appendChild(o);P.push({o,s});}
   const svg=document.createElementNS(NS,'svg');svg.setAttribute('width','2');svg.setAttribute('height','2');svg.style.cssText='position:absolute;left:0;top:0;overflow:visible';
@@ -33,7 +34,7 @@ const nodes=new WeakMap();
 function render(layer,items,t){
   let map=nodes.get(layer);if(!map){map=new Map();nodes.set(layer,map);}
   const seen=new Set();
-  for(const it of items){seen.add(it.id);let nd=map.get(it.id);const sig=[it.text,it.fx].join('|');
+  for(const it of items){seen.add(it.id);let nd=map.get(it.id);const sig=[it.text,it.fx,it.words?JSON.stringify(it.words):''].join('|');
     if(nd&&nd.sig!==sig){nd.w.remove();nd=null;}if(!nd){nd=build(layer,it);nd.sig=sig;map.set(it.id,nd);}
     draw(nd,it,t-it.start);}
   for(const [id,nd] of map)if(!seen.has(id)){nd.w.remove();map.delete(id);}
@@ -46,6 +47,9 @@ function draw(nd,it,lt){const d=Math.max(.3,it.dur),vis=lt>=0&&lt<d;nd.w.style.d
   nd.plate.style.opacity=0;nd.line.setAttribute('d','');nd.w.style.transform='none';
   const one=p=>T(nd.P[0].o,p);const fx=it.fx||'pop';
   switch(fx){
+  case 'karaoke':{one({s:1,o:fin*(1-xo),y:14*(1-E.out(clamp(lt/.25)))});const acc=it.accent||'#ffd43b',dim=it.dim||'rgba(255,255,255,.55)';
+    [...s0.children].forEach((sp,k)=>{const w=it.words[k];if(!w)return;const on=lt>=w[1]&&lt<w[2],past=lt>=w[2];sp.style.color=on?acc:past?col:dim;sp.style.transform=on?'scale(1.08)':'none';});
+    if(it.plate!==false){s0.style.background=it.box||'rgba(10,14,20,.72)';s0.style.boxShadow='none';}break;}
   case 'fade':one({o:clamp(lt/.35)*(1-xo),y:20*(1-E.out(clamp(lt/.45)))});break;
   case 'pop':one({s:(lt<.08?0:ein)*(1-.15*xo),o:fin*(1-xo)});break;
   case 'stretch':{const m=d*.5,n=Math.round(lt<.35?0:lt<m?5*E.out(clamp((lt-.35)/(m-.35))):5*(1-E.in(clamp((lt-m)/.25))));const txt=stretchText(it.text,n);if(s0.textContent!==txt)s0.textContent=txt;one(base);break;}
