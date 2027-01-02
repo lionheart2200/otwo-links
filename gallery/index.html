@@ -148,6 +148,25 @@ const TEACH={title:'حركات التعليم',items:[
    const star=sv('path',{d,fill:'none',stroke:'#e9c46a','stroke-width':6,'stroke-linejoin':'round'},s);star.style.strokeDasharray=3000;P.push([star,Math.hypot(r-1,c-1)]);}
   return t=>{P.forEach(([p,dd])=>{p.style.strokeDashoffset=3000*(1-E.io(C((t-.2-dd*.35)/1.2)));});};}],
 ]};
+const PAPER='background-color:#efe8da;background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1.5px),radial-gradient(rgba(0,0,0,.035) 1px,transparent 1.5px);background-size:9px 9px,13px 13px;background-position:0 0,5px 7px';
+const step12=t=>Math.floor(t*12)/12;
+const POST={title:'بوسترات متحركة (ستايل ملصقات)',items:[
+ ['po-giant','كلمة عملاقة على ورق','كلمة عربي واحدة ≤ 8 حروف تملا الشاشة',(f)=>{f.style.cssText+=';'+PAPER;el('div','position:absolute;right:-60px;top:160px;width:420px;height:420px;background:#d62828;clip-path:polygon(100% 0,0 0,100% 100%)',null,f);
+  const w=el('div','position:absolute;left:0;right:0;top:760px;text-align:center;font:900 250px/1 "Alan Sans";color:#111;letter-spacing:0','شاركها',f);
+  return t=>{const u=step12(t);const k=E.back(C((u-.2)/.35));w.style.transform=`scale(${.2+.8*k}) rotate(${-4+4*k}deg)`;w.style.opacity=C(k*3);};}],
+ ['po-card','كارت أسود بشريط لاصق','جملة قصيرة على كارت مائل فوق الورق',(f)=>{f.style.cssText+=';'+PAPER;const c=el('div','position:absolute;left:170px;top:640px;width:740px;height:620px;background:#111;box-shadow:12px 18px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px',null,f);
+  el('div','font:900 120px "Alan Sans";color:#fff','ابعتها',c);el('div','font:900 120px "Alan Sans";color:#777','لصاحبك',c);
+  const tp=[[120,600],[800,1230]].map(([x,y])=>el('div',`position:absolute;left:${x}px;top:${y}px;width:220px;height:70px;background:rgba(240,220,150,.75);transform:rotate(${x<500?-18:14}deg)`,null,f));
+  return t=>{const u=step12(t);const k=E.out(C((u-.2)/.35));c.style.transform=`translateY(${(1-k)*900}px) rotate(${-6+3*k}deg)`;tp.forEach((p,i)=>p.style.opacity=u>.6+i*.15?1:0);};}],
+ ['po-tear','ورقة بتتقطّع وتكشف','انتقال بين بوسترين',(f)=>{const a=el('div','position:absolute;inset:0;'+PAPER,null,f);el('div','position:absolute;left:0;right:0;top:820px;text-align:center;font:900 170px "Alan Sans";color:#111','قبل',a);
+  const b=el('div','position:absolute;inset:0;background:#111',null,f);el('div','position:absolute;left:0;right:0;top:820px;text-align:center;font:900 170px "Alan Sans";color:#efe8da','بعد',b);
+  const J=Array.from({length:24},(_,i)=>[i/23*100,(i%2?0:3)+((i*37)%5)]);
+  return t=>{const u=E.io(C((step12(t)-.6)/1));const y=-10+120*u;b.style.clipPath=`polygon(0 0,100% 0,${J.map(([x,d])=>`${100-x}% ${y+d}%`).join(',')})`;};}],
+ ['po-collage','كلمات في صناديق كولاج','جملة متقسمة كلمات، كل كلمة في صندوق بلون مختلف',(f)=>{f.style.cssText+=';'+PAPER;const W2=[['أول',180,560,'#111','#fff',-5],['زبون',460,760,'#fff','#111',4],['ليك',200,980,'#d62828','#fff',-3],['إزاي؟',430,1200,'#111','#ffd43b',6]];
+  const bx=W2.map(([w,x,y,bg,fg,r])=>el('div',`position:absolute;left:${x}px;top:${y}px;padding:10px 40px;background:${bg};color:${fg};font:900 130px/1.2 "Alan Sans";box-shadow:8px 10px 0 rgba(0,0,0,.2);transform:rotate(${r}deg) scale(0)`,w,f));
+  return t=>{const u=step12(t);bx.forEach((b,i)=>{const k=u>.2+i*.35?1:0;b.style.transform=`rotate(${W2[i][5]}deg) scale(${k})`;});};}],
+]};
+const gP=sec('posters',POST.title);POST.items.forEach(([id,name,use,setup])=>card(gP,id,name,use,setup,3));
 const gE=sec('teach',TEACH.title);TEACH.items.forEach(([id,name,use,setup])=>card(gE,id,name,use,setup,3));
 for(const k in MOVES){const g=sec(k,MOVES[k].title);MOVES[k].items.forEach(([id,name,use,setup])=>card(g,id,name,use,setup,LOOP[k]));}
 function fit(){for(const c of cards){c.fr.style.transform=`scale(${c.st.clientWidth/W})`;}}
